@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Image Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="title">AI Image Detector</h1>
+    <p class="subtitle">Detect whether an image is Real or AI Generated</p>
+
+    <div class="card">
+        <form action="/predict" method="POST" enctype="multipart/form-data">
+            
+            <label class="upload-box">
+                <input type="file" name="image" requir                git inited>
+                <span>Click to Upload Image</span>
+            </label>
+
+            <button type="submit" class="btn">Analyze Image</button>
+
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
